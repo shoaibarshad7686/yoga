@@ -1,0 +1,6 @@
+{
+  "name": "YogaPose AI",
+  "description": "Real-time yoga pose recognition powered by Teachable Machine.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

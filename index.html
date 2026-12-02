@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>YogaPose AI — Perfect your yoga with AI</title>
+    <meta
+      name="description"
+      content="Real-time yoga pose recognition powered by Teachable Machine. Get live confidence feedback, hold timers, and alignment guidance."
+    />
+    <meta property="og:title" content="YogaPose AI — Perfect your yoga with AI" />
+    <meta
+      property="og:description"
+      content="Real-time yoga pose recognition powered by Teachable Machine."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- TensorFlow.js loaded via CDN for Teachable Machine Image & Pose models -->
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@1.7.4/dist/tf.min.js"></script>
+  </head>
+  <body class="antialiased selection:bg-teal-600 selection:text-white">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
